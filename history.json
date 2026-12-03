@@ -1100,5 +1100,63 @@
   "forks": 0,
   "watchers": 2,
   "openIssues": 1
+ },
+ {
+  "date": "2026-12-03",
+  "totals": {
+   "installers": 128,
+   "signatures": 27,
+   "checks": 750,
+   "other": 0,
+   "manualEstimate": 101
+  },
+  "versions": {
+   "v0.4.0": {
+    "installers": 70,
+    "signatures": 5,
+    "checks": 566,
+    "other": 0
+   },
+   "v0.3.0": {
+    "installers": 10,
+    "signatures": 3,
+    "checks": 52,
+    "other": 0
+   },
+   "v0.2.3": {
+    "installers": 6,
+    "signatures": 3,
+    "checks": 34,
+    "other": 0
+   },
+   "v0.2.2": {
+    "installers": 9,
+    "signatures": 4,
+    "checks": 31,
+    "other": 0
+   },
+   "v0.2.1": {
+    "installers": 11,
+    "signatures": 4,
+    "checks": 17,
+    "other": 0
+   },
+   "v0.2.0": {
+    "installers": 12,
+    "signatures": 3,
+    "checks": 19,
+    "other": 0
+   },
+   "v0.1.0": {
+    "installers": 10,
+    "signatures": 5,
+    "checks": 31,
+    "other": 0
+   }
+  },
+  "stars": 2,
+  "forks": 0,
+  "watchers": 2,
+  "openIssues": 1
  }
 ]
